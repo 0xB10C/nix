@@ -46,7 +46,7 @@ jobs:
       if: startsWith(matrix.runsOn, 'macos-')
       run: sudo launchctl limit maxfiles 1024 524288
     - name: Install nix
-      uses: cachix/install-nix-action@v31
+      uses: cachix/install-nix-action@v32
       with:
         nix_path: "${{ matrix.nixPath }}"
         extra_nix_config: |
