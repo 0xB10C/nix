@@ -32,6 +32,9 @@ in
     { config, lib, ... }:
     {
       virtualisation.cores = 1;
+      # asmap-tool.py peaks at more than 800 MB while decoding, which
+      # OOMs the VM with the default 1024 MB.
+      virtualisation.memorySize = 1536;
     };
 
   testScript = ''
