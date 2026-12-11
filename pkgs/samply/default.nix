@@ -9,13 +9,13 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "samply";
-  version = "0-unstable-2026-11-02";
+  version = "0-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "mstange";
     repo = "samply";
-    rev = "dea56099bba34dfc5da4a8c9365d90b6eabffac7";
-    hash = "sha256-ydBgyohIOtbvol1TvGfse2b8adhONge4G7x68sBOda0=";
+    rev = "478d863d35e2917ddc3a555794a061cae13ec546";
+    hash = "sha256-c8THY2bUmUnCtgzzfAJTa3aJn2AXobIA8/Iq33OfNQw=";
   };
 
   cargoHash = "sha256-pncRQ0ZCw7ZUZvxZ9mSaZA8kOrvM1oQwHAG+6eQ6K0c=";
