@@ -3,13 +3,13 @@
 rustPlatform.buildRustPackage rec {
   pname = "fork-observer";
   name = "fork-observer";
-  version = "47d6f10de95358fc408b7c42a30b53ce32b77d75";
+  version = "a6fb33749aabfe53259ca191557fa74d9b632a23";
 
   src = pkgs.fetchFromGitHub {
     owner = "0xB10C";
     repo = "fork-observer";
     rev = version;
-    sha256 = "sha256-s9qNbtWo1xtbY5sWZSeScs1h+8PcIQIA7AtbTDSt8J0=";
+    sha256 = "sha256-wlxypKAXjBCjUyPbNaE9xD1hKnf92E72tGM+BFSm1bk=";
   };
 
   nativeBuildInputs = with pkgs; [ pkg-config ];
@@ -20,7 +20,7 @@ rustPlatform.buildRustPackage rec {
   BITCOIND_SKIP_DOWNLOAD = "1";
   BITCOIND_EXE = "${pkgs.bitcoind}/bin/bitcoind";
 
-  cargoHash = "sha256-6uTDvXlxQUdqEIJz4D1eaJq9Fkcf4ddOJVyDSZND0wA=";
+  cargoHash = "sha256-sx41cKw2uKPTvKGJLjOvumpRu7KiNO6oJeP/fEp3w7c=";
 
   postInstall = ''
     cp -r www $out/www
