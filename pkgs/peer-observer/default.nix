@@ -9,13 +9,13 @@
 rustPlatform.buildRustPackage rec {
   name = "peer-observer";
   pname = "peer-observer";
-  version = "8889014d3ae01e3f14795041cb4ff501c5c61aa0";
+  version = "fcb7f917de305455828b236ce11876ce42e81b56";
 
   src = pkgs.fetchFromGitHub {
     owner = "peer-observer";
     repo = "peer-observer";
     rev = version;
-    sha256 = "sha256-J0zH+qPiZpZillqaPA5IwsNA0F/ix15bklsHEaH+xwE=";
+    sha256 = "sha256-HYxDjsuhLCZeGGT7votZBbc/9iuZm9iiM32voqEKCFM=";
   };
 
   # needed for the archiver to know the GIT_HASH
@@ -56,7 +56,7 @@ rustPlatform.buildRustPackage rec {
       "--exclude log-extractor"
   ];
 
-  cargoHash = "sha256-GOswqe5rre4p0SB3f0JiOXz3886GMOsvylZwn/ed/EM=";
+  cargoHash = "sha256-weh0nXLZeAm4JWsarv12WlfqOTGNETvImGBPyXlo1lg=";
 
   # The libbpf vendored by libbpf-sys ships its own linux/types.h, which shadows
   # the kernel one and lacks __s128/__u128. Newer kernel headers use __u128 in
