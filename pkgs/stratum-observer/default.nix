@@ -3,13 +3,13 @@
 rustPlatform.buildRustPackage rec {
   pname = "stratum-observer";
   name = "stratum-observer";
-  version = "b0cdc7af6bec2803271c7f8b4fc2ae60e0c995c9";
+  version = "d3625c5b545e439c3bbb4a8a2dd78249002dc9a8";
 
   src = pkgs.fetchFromGitHub {
     owner = "0xB10C";
     repo = "stratum-observer";
     rev = version;
-    sha256 = "sha256-g2SmTcvTzYJSzkv3LrgFJsvRLpUf2l/ohx/zzYBYYhg=";
+    sha256 = "sha256-MDjgd/ot7V21gOYxI/IJiCdjdf/3kzq0c5KZmoeIYFo=";
   };
 
   nativeBuildInputs = [ postgresql ];
