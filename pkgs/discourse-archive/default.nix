@@ -5,7 +5,7 @@
 
 python3.pkgs.buildPythonPackage rec {
   pname = "discourse-archive";
-  version = "02f216c349e38cf4b25bc0e8d9a6167e96432f04";
+  version = "6300835ff95c159b23fd3b4367668246c5c00519";
 
   pyproject = true;
 
@@ -13,7 +13,7 @@ python3.pkgs.buildPythonPackage rec {
     owner = "0xB10C";
     repo = "discourse-archive";
     rev = version;
-    hash = "sha256-ZIJkt2TTAnUrs5GCHosOMSGZT8g0e3M/auYU/KonW50=";
+    hash = "sha256-B5u7l4gSIxjOJPjoALP1YgoV1eu0v5aBlBEHFM/WWfs=";
   };
 
   # The repo uses a flat layout with multiple top-level modules (archive.py
