@@ -1,12 +1,12 @@
 { stdenv, pkgs, lib, rustPlatform, ... }:
 
 let
-  version = "18ca5a26687452c663abbd4f991fc7a39c74a31e";
+  version = "c02baf6072385d1b6c01052f0da44958a931829d";
   src = pkgs.fetchFromGitHub {
     owner = "0xB10C";
     repo = "mainnet-observer";
     rev = version;
-    sha256 = "sha256-T3OMBprAqqvYNQ1eT0MR+nC0eSYvuhfivt9CEGCwTqU=";
+    sha256 = "sha256-Ngc/DnrHMEH8Kjyost0TIJ6SZEmYhoYP1J8WwBJ8leo=";
   };
 in {
   backend = rustPlatform.buildRustPackage rec {
