@@ -14,6 +14,10 @@ pkgs.rustPlatform.buildRustPackage rec {
 
   cargoHash = "sha256-7u39nIpUp+zKOv0P/ZJ4H9Z4WMEp+X2tBWVxNI5k/JA=";
 
+  # The tests build an octocrab client, which fails without any root CA
+  # certificates. There are none in the sandbox by default.
+  nativeCheckInputs = [ pkgs.cacert ];
+
   meta = {
     description = ''
       Download issues and pull-requests from the GitHub API and
