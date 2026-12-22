@@ -77,6 +77,16 @@ jobs:
             echo "trying to update package: '${{ matrix.package }}'"
             # Don't do the updates while on master, otherwise we pollute it with updates of other packages
             BRANCH="auto-update-${{ matrix.package }}"
+
+            # Marking an update PR as draft pauses updates for that package: the
+            # force-push below would overwrite what's on the branch. Ignore PRs
+            # from forks, as these can use the same branch name.
+            DRAFT_PR=$(gh pr list --head $BRANCH --json number,isDraft,isCrossRepository -q 'map(select(.isDraft and (.isCrossRepository | not))) | .[0].number // empty')
+            if [ -n "$DRAFT_PR" ]; then
+              echo "::notice::Not updating ${{ matrix.package }}: PR #$DRAFT_PR is a draft."
+              exit 0
+            fi
+
             git branch -D $BRANCH || true
             git checkout -b $BRANCH
             CURRENT_HEAD=$(git log -1 --format=%H)

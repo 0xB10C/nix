@@ -17,6 +17,10 @@ packages. Run the following command to update, for example, miningpool-observer.
 $ nix-update miningpool-observer --flake --version=skip
 ```
 
+Packages are also updated automatically: a daily workflow opens an `auto-update-<package>`
+PR and force-pushes newer versions to it. Mark the PR as draft to pause the updates for
+that package, and as ready for review to resume them.
+
 [`nix-update`]: https://github.com/Mic92/nix-update
 
 ## Integration tests
