@@ -3,13 +3,13 @@
 rustPlatform.buildRustPackage rec {
   pname = "addrman-observer-proxy";
   name = "addrman-observer-proxy";
-  version = "93efdc4b71bdaa45e15dec04e0427587834e9ba6";
+  version = "58ab040a56af912d3214974ad4312360bec53546";
 
   src = pkgs.fetchFromGitHub {
     owner = "0xB10C";
     repo = "addrman-observer";
     rev = version;
-    sha256 = "sha256-vJqpffT/ttbKaj/j/McQXGGsBxYnXTRfinF8M2Y0I8Y=";
+    sha256 = "sha256-C7jCE3fmi8zpXZpijjhhxyXBDMLauLtVvUkUQWDAF8o=";
   };
 
   sourceRoot = "source/proxy";
