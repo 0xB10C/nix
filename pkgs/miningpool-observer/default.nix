@@ -3,13 +3,13 @@
 pkgs.rustPlatform.buildRustPackage rec {
   name = "miningpool-observer";
   pname = "miningpool-observer";
-  version = "56c211944278d14ef41ab7ce2dd8aebb0c77bae2";
+  version = "cfce92257afabbe8accbd478a313c6efcb96029a";
 
   src = fetchFromGitHub {
     owner = "0xB10C";
     repo = "miningpool-observer";
     rev = version;
-    sha256 = "sha256-pATLQzdmAR8JDYEDDkynFPnYlfvkQfsHonU+bxRPQgc=";
+    sha256 = "sha256-xPNRQMQlPkJ+Otg7IHDRuPj6rDxW32qAoBF2SkZY5xY=";
   };
 
   nativeBuildInputs = [ pkgs.pkg-config ];
