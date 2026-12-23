@@ -3,16 +3,16 @@
 pkgs.rustPlatform.buildRustPackage rec {
   name = "github-metadata-backup";
   pname = "github-metadata-backup";
-  version = "29c8f342a35b1d1ecb8318797c71c4c1a980c1a3";
+  version = "9cee3cbc9f8461bf52a2de8b79aa0b640fdc69d1";
 
   src = pkgs.fetchFromGitHub {
     owner = "0xb10c";
     repo = "github-metadata-backup";
     rev = version;
-    sha256 = "sha256-8hDQuMnDmyn+lFg/6kx/NGNkQVgjiHRW0gpeKijFhrk=";
+    sha256 = "sha256-md0z755+nJ00BzRAbsL3PJoRMSXYvmxEpiwhhbdMWfo=";
   };
 
-  cargoHash = "sha256-7u39nIpUp+zKOv0P/ZJ4H9Z4WMEp+X2tBWVxNI5k/JA=";
+  cargoHash = "sha256-2gAXpz52oPq544tepsityO7WY74EBDd4tOSEkDKxKEc=";
 
   # The tests build an octocrab client, which fails without any root CA
   # certificates. There are none in the sandbox by default.
