@@ -9,13 +9,13 @@
 rustPlatform.buildRustPackage rec {
   name = "peer-observer";
   pname = "peer-observer";
-  version = "68140c32aa0c8e208937b11cdb5e99820770e247";
+  version = "a03237caf48e9d2c0578ae9972b66d8a437aab0f";
 
   src = pkgs.fetchFromGitHub {
     owner = "peer-observer";
     repo = "peer-observer";
     rev = version;
-    sha256 = "sha256-9N4JautVLHXHnW8+wEIaNb4e2jDA+MgVcoMwVrkS1mg=";
+    sha256 = "sha256-u2/WYsR+Y3ouJDfbF6EVWG8rxyI+orlypmtrh7Zs8aY=";
   };
 
   # needed for the archiver to know the GIT_HASH
