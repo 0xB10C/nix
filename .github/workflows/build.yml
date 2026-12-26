@@ -19,10 +19,11 @@ jobs:
         nixPath:
           - nixpkgs=channel:nixos-unstable
           - nixpkgs=channel:nixos-26.11
-        runsOn:
-          - ubuntu-latest
-          - ubuntu-24.04-arm
-          - macos-26
+        # No macOS jobs on pull requests: GitHub is short on macOS arm64 runners
+        # and cancels jobs that don't get one within about 15 minutes, which fails
+        # the PR. macOS is still built on master, daily, and on manual runs.
+        # https://github.com/orgs/community/discussions/211885
+        runsOn: ${{ fromJSON(github.event_name == 'pull_request' && '["ubuntu-latest", "ubuntu-24.04-arm"]' || '["ubuntu-latest", "ubuntu-24.04-arm", "macos-26"]') }}
     runs-on: "${{ matrix.runsOn }}"
     steps:
     - name: Checkout repository
